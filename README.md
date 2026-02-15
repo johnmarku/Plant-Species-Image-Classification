@@ -1,30 +1,46 @@
 # Plant-Species-Image-Classification
 A. Project Overview
+
 ● Brief description of the project 
+
 This project is a Seaweed Identification that uses Machine Learning to recognize different types of seaweed species. I trained a model using Teachable Machine with 20 different seaweed species found in coastal areas. For each seaweed type, I collected over 250 images showing different colors, shapes, and sizes. The model can now identify these seaweeds when shown a new picture. This could be useful for marine biology students, researchers, or anyone interested in learning about seaweeds along the shore.
+
 ● Purpose of the image classification model
+
 The purpose of this image classification model is to automatically identify different types of seaweed species from photos.
+
 B. Plant Species Section
 For each of the 20 plant species:
+
 ● Provide a basic description, including:
+
 1. Sargassum
 Common name: Sargassum / Gulfweed
+
 Scientific name: Sargassum species / Seaweed
+
 Description: Sargassum is a brown seaweed that floats on the ocean surface. It has small, berry-like air bladders that help it stay afloat to reach sunlight. It can grow up to several meters long and has a rough, slightly sticky texture. It is famous for forming large floating mats in the Sargasso Sea, where it provides shelter for fish, turtles, and crabs. When it washes ashore in large amounts, it can smell like rotten eggs as it decomposes.
+
 C. Model Training Details
 ● Epochs 50
 ● Batch size 16
 ● Learning rate 0.001
 ● Number of images per class 250 class
+
 D. Model Evaluation
+
 ● Embedded screenshots of:
 ○ Confusion matrix   sample screenshot LINK (https://drive.google.com/file/d/1s0DuPa4XZHGFMlxs3RSzFIcdmmSqWWvj/view?usp=drive_link)
 Sargassum 100%. The model is VERY confident this is Sargassum
 Other seaweeds20% or less	All other species got very low scores
+
 ○ Accuracy per class 90%
+
 ○ Overall model accuracy 84%
+
 E. Model Testing
 LINK TM FILE(https://drive.google.com/file/d/16OS7xzQoNY9HW3Xwzeh5roCNPjULcyES/view?usp=drive_link)
+
 ● Embedded 10 testing screenshots from the Preview section
 LINK (https://drive.google.com/file/d/1s0DuPa4XZHGFMlxs3RSzFIcdmmSqWWvj/view?usp=drive_link)
 LINK (https://drive.google.com/file/d/1PsMPGHCu1GxMv1ho3zUohtTDWUcyvC1P/view?usp=drive_link)
