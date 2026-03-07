@@ -262,6 +262,8 @@ A type of marine algae commonly found in coastal waters, contributing to marine 
 
 C. Model Training Details
 ● Epochs 50
+<img src="Evaluation_screenshots/accuracy per epoch.png" width="700">
+<img src="Evaluation_screenshots/loss per epoch.png" width="700">
 ● Batch size 16
 ● Learning rate 0.001
 ● Number of images per class 250 class
@@ -272,11 +274,11 @@ C. Model Training Details
 D. Model Evaluation
 
 ● Embedded screenshots of:
-○ Confusion matrix   sample screenshot LINK (https://drive.google.com/file/d/1s0DuPa4XZHGFMlxs3RSzFIcdmmSqWWvj/view?usp=drive_link)
-Sargassum 100%. The model is VERY confident this is Sargassum
-Other seaweeds20% or less	All other species got very low scores
+○ Confusion matrix  
+<img src="Evaluation_screenshots/confusion matrix.png" width="700">
 
-○ Accuracy per class 90%
+○ Accuracy per class
+<img src="Evaluation_screenshots/acuracy per class.png" width="700">
 
 ○ Overall model accuracy 84%
 
@@ -284,16 +286,7 @@ E. Model Testing
 LINK TM FILE(https://drive.google.com/file/d/16OS7xzQoNY9HW3Xwzeh5roCNPjULcyES/view?usp=drive_link)
 
 ● Embedded 10 testing screenshots from the Preview section
-LINK (https://drive.google.com/file/d/1s0DuPa4XZHGFMlxs3RSzFIcdmmSqWWvj/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1PsMPGHCu1GxMv1ho3zUohtTDWUcyvC1P/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1X_-LHqB-qBjOhVi980q9xN03-oL0MwBp/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1uJrlWdIH0L3VjL8jrYyZg8Jjx0Xg6eOW/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1OQqnWaJuUtfkG-RdDueMup9rsaL8bhdr/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1RItMzoUMb1e3oYyMxGUsdiuQDwKK4VGe/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1Z_xTFrDx2QmE9I7HfyoypeQfYSr16B39/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1Zzr0OgZjx8BH4151A-ShppA8LGqgTVb6/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/1p2iIQssXTSZ_x52WjkJo-kObWbt7aQYY/view?usp=drive_link)
-LINK (https://drive.google.com/file/d/16MIKY9NyS1cOUeCGJq5kfusBeMSUxkjH/view?usp=drive_link)
+
 
 
 
